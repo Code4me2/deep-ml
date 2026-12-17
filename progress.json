@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:20:28.402Z",
+  "generated_at": "2026-12-17T07:36:57.138Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -87,6 +87,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-13T23:20:27.658Z",
       "last_pushed_at": "2026-12-13T23:20:27.658Z"
+    },
+    "math:7": {
+      "kind": "math",
+      "id": "7",
+      "title": "Vector Operations",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/7",
+      "path": "math/0007-vector-operations",
+      "first_solved_at": "2026-12-17T07:36:56.594Z",
+      "last_pushed_at": "2026-12-17T07:36:56.594Z"
     }
   }
 }
